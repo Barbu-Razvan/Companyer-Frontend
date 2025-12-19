@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    /* @apply scrollbar scrollbar-track-dark-700 scrollbar-thumb-custom-2 hover:scrollbar-thumb-custom-3; */
+  }
+
+  html {
+    font-size: 16px;
+
+    min-height: 100%;
+    position: relative;
+
+    scroll-behavior: smooth;
+  }
+
+  body {
+    height: 100%;
+    margin: 0;
+    scrollbar-width: thin;
+  }
+
+  input:-webkit-autofill {
+    transition: background-color 999999s ease-in-out 0s;
+    -webkit-text-fill-color: rgb(var(--color-light-100) / 1) !important;
+  }
+}
